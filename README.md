@@ -2,7 +2,7 @@
 
 **Sample project - fictional data**
 
-**[Open the live demo](https://chand-01.github.io/website-assistant-widget/)**
+**[Open the live demo](https://mahmudul-data.github.io/website-assistant-widget/)**
 
 ![Cover](images/cover.png)
 
@@ -42,4 +42,4 @@ The live demo does not use the server. The server code was tested with a stand-i
 <img src="images/3_phone.png" alt="Phone" width=300>
 
 ---
-Made by Mahmudul Alam, Data, Excel & Automation Specialist | Web Developer. More samples: [portfolio](https://github.com/Chand-01/portfolio)
+Made by Mahmudul Alam, Data, Excel & Automation Specialist | Web Developer. More samples: [portfolio](https://github.com/mahmudul-data/portfolio)
