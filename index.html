@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Halden Lamps | Sample shop with a question widget</title>
+<meta name="description" content="Fictional lamp shop that shows a website assistant widget. It answers from a small FAQ, without a server.">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/figtree.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<p class="sample">Sample project - fictional shop</p>
+<header><strong>Halden Lamps</strong><span>Table lamps, made to be repaired</span></header>
+<main>
+<h1>Switch one on</h1>
+<p class="lead">Six lamps from a workshop that does not exist. Tap a lamp to see its light, then ask the assistant in the corner about delivery, bulbs or returns.</p>
+<ul id="lamps"></ul>
+<section><h2>Try these questions</h2><p>The assistant finds answers in a small FAQ. It understands other words and small typing mistakes, and it says so when it does not know.</p>
+<div class="try"><button>when will my lamp ship</button><button>can i put it on the balcony</button><button>do you have a garantee</button><button>do you sell bicycles</button></div></section>
+</main>
+<footer>Halden Lamps does not exist. Sample by Mahmudul Alam.</footer>
+<faq-assistant faq="widget/faq.json"></faq-assistant>
+<script type="module" src="widget/assistant.js"></script>
+<script type="module" src="shop.js"></script>
+</body>
+</html>

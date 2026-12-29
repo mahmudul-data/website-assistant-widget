@@ -1,0 +1,15 @@
+@font-face{font-family:Figtree;src:url(fonts/figtree.woff2) format("woff2");font-weight:300 900;font-display:swap}
+*{box-sizing:border-box}body{margin:0;background:#1B1830;color:#F3F0FF;font:400 1.0625rem/1.55 Figtree,system-ui,sans-serif}
+:focus-visible{outline:3px solid #FFC66B;outline-offset:3px}
+.sample{margin:0;background:#FFC66B;color:#1B1830;text-align:center;font-size:.875rem;font-weight:600;padding:.35rem 1rem}
+header,main,footer{width:min(1080px,100% - 2.5rem);margin-inline:auto}header{display:flex;justify-content:space-between;gap:.2rem 1rem;flex-wrap:wrap;padding:1.2rem 0;border-bottom:1px solid #4A4568}header strong{font-size:1.25rem}header span,footer,.lead,section p{color:#CFCAE6}
+h1{font-size:clamp(2.6rem,8vw,5rem);line-height:1;letter-spacing:-.035em;font-weight:800;margin:3rem 0 1rem}h2{font-size:1.6rem;margin:0 0 .5rem}.lead{max-width:56ch;font-size:1.15rem;margin:0 0 2.2rem}
+#lamps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
+#lamps button{width:100%;background:#262143;border:0;border-radius:18px;padding:1.2rem 1.2rem 1rem;color:inherit;font:inherit;cursor:pointer;text-align:left;overflow:hidden}#lamps button:hover{background:#2E2850}
+#lamps svg{display:block;width:100%;max-height:270px;overflow:visible}.shade{fill:var(--c);filter:brightness(.55) saturate(.7);transition:filter .25s}.glow{fill:var(--c);opacity:0;transition:opacity .35s;filter:blur(26px)}
+[aria-pressed=true] .shade{filter:brightness(1.12)}[aria-pressed=true] .glow{opacity:.5}
+#lamps span{display:flex;justify-content:space-between;margin-top:.9rem;position:relative}#lamps i{font-style:normal;color:#CFCAE6}
+section{margin:3.5rem 0;padding-bottom:3rem}section p{max-width:58ch}.try{display:flex;flex-wrap:wrap;gap:.6rem}.try button{font:inherit;color:inherit;background:none;border:1.5px solid #8D85B5;border-radius:999px;padding:.55rem 1.1rem;cursor:pointer}.try button:hover{background:#2E2850}
+footer{border-top:1px solid #4A4568;padding:1.4rem 0 6rem}
+@media(max-width:700px){#lamps{grid-template-columns:1fr 1fr;gap:.7rem}#lamps button{padding:.9rem}}
+@media(prefers-reduced-motion:reduce){.shade,.glow{transition:none}}

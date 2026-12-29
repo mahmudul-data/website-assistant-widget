@@ -1,0 +1,19 @@
+{
+  "shop": "Halden Lamps",
+  "greeting": "Hello! Ask me about delivery, returns, bulbs or repairs.",
+  "contact": "Please write to the shop with the contact form.",
+  "items": [
+    { "id": "delivery-time", "q": "How long does delivery take?", "a": "Lamps in stock leave the workshop within 2 working days. Delivery takes 2 to 4 working days after that.", "words": "shipping arrive ship days fast when express" },
+    { "id": "delivery-cost", "q": "How much is delivery?", "a": "Delivery costs $6. It is free for orders above $120.", "words": "shipping cost price fee free postage" },
+    { "id": "delivery-abroad", "q": "Do you deliver to other countries?", "a": "Not yet. We deliver inside the country only.", "words": "international abroad overseas ship worldwide europe" },
+    { "id": "track", "q": "Where is my order?", "a": "You get an email with a tracking link when the parcel leaves. If nothing arrives within 6 working days, write to us with your order number.", "words": "track tracking parcel package late status missing" },
+    { "id": "returns", "q": "Can I return a lamp?", "a": "Yes, within 30 days and in the original box. We pay the return label for damaged lamps. For other returns you pay $6.", "words": "refund send back exchange money return policy" },
+    { "id": "damaged", "q": "My lamp arrived broken. What now?", "a": "Sorry about that. Send us a photo within 7 days and we ship a new lamp at no cost. You can keep or recycle the broken one.", "words": "damaged cracked defective glass smashed faulty" },
+    { "id": "bulb", "q": "Which bulb fits?", "a": "All lamps use an E27 LED bulb up to 9 watts. One warm white bulb is in the box.", "words": "light bulb socket e27 watt led fitting replace included" },
+    { "id": "dim", "q": "Can the lamps be dimmed?", "a": "Moss and Orbit have a dimmer on the cable. The other lamps work with a dimmable LED bulb and a wall dimmer.", "words": "dimmer dimmable brightness bright" },
+    { "id": "outside", "q": "Can I use a lamp outdoors?", "a": "No. All our lamps are made for dry rooms. Please do not use them on a balcony or in a bathroom.", "words": "outside garden balcony bathroom rain wet waterproof" },
+    { "id": "clean", "q": "How do I clean the shade?", "a": "Unplug the lamp and let it cool. Wipe paper and linen shades with a dry brush, glass shades with a damp cloth.", "words": "cleaning wash dust dirty care" },
+    { "id": "warranty", "q": "Is there a warranty?", "a": "Yes, 3 years on every lamp. It covers the socket, the cable and the switch, not the bulb.", "words": "guarantee repair years stopped working" },
+    { "id": "pay", "q": "How can I pay?", "a": "By card or bank transfer. We send lamps after the payment has arrived.", "words": "payment credit card transfer invoice paypal installments" }
+  ]
+}
